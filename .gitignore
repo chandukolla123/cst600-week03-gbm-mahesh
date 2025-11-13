@@ -1,0 +1,19 @@
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Data and models
+data/processed/
+models/
+figures/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
